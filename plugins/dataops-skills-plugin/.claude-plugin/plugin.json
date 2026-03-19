@@ -1,0 +1,10 @@
+{
+  "name": "dataops-skills-plugin",
+  "description": "DataOps diagnostic trees and operational procedures for data pipeline management. Includes Kafka debugging, Flink ops, ClickHouse optimization, dbt workflows, game analytics, and incident reporting.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Junsu Lee (Aguantar)"
+  },
+  "license": "MIT",
+  "keywords": ["dataops", "kafka", "flink", "clickhouse", "dbt", "pipeline"]
+}

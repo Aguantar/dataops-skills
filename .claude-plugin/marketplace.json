@@ -1,0 +1,25 @@
+{
+  "name": "dataops-skills",
+  "owner": {
+    "name": "Junsu Lee (Aguantar)",
+    "email": "aguantar7093@gmail.com"
+  },
+  "metadata": {
+    "description": "DataOps Skills for data pipeline operations — Kafka debugging, Flink management, ClickHouse optimization, dbt workflows, and incident reporting. Based on real CDC pipeline operational experience.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "dataops-skills-plugin",
+      "source": "./plugins/dataops-skills-plugin",
+      "description": "DataOps diagnostic trees and operational procedures for data pipeline management",
+      "version": "0.1.0",
+      "author": {
+        "name": "Junsu Lee (Aguantar)"
+      },
+      "license": "MIT",
+      "keywords": ["dataops", "kafka", "flink", "clickhouse", "dbt", "pipeline", "incident"],
+      "category": "data-engineering"
+    }
+  ]
+}
